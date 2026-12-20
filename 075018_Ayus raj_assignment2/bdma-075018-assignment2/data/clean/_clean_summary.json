@@ -1,0 +1,28 @@
+{
+  "raw_order_documents": 12150,
+  "clean_order_documents": 11972,
+  "clean_product_documents": 160,
+  "status_counts": {
+    "delivered": 9290,
+    "unavailable": 383,
+    "processing": 765,
+    "shipped": 850,
+    "cancelled": 684
+  },
+  "payment_type_counts": {
+    "credit_card": 6649,
+    "voucher": 927,
+    "boleto": 2635,
+    "debit_card": 1761
+  },
+  "delivered_orders": 9290,
+  "delivered_with_valid_dates": 9220,
+  "late_orders": 2012,
+  "late_rate_pct": 21.82,
+  "avg_review_late": 3.101,
+  "avg_review_on_time": 4.209,
+  "total_payment_value": 19341492.32,
+  "cancelled_orders": 684,
+  "cancelled_payment_value": 1096785.43,
+  "rows_dropped_total": 178
+}

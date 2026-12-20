@@ -1,0 +1,44 @@
+{
+  "dataset": "synthetic e-commerce orders",
+  "seed": 20241213,
+  "generated_at": "2024-12-31",
+  "period": "2024-01-01 to 2024-12-30",
+  "records": {
+    "orders_raw_documents": 12150,
+    "orders_unique_intended": 12000,
+    "products_documents": 160,
+    "customers_in_pool": 3200
+  },
+  "generation_rules": {
+    "order_id": "ORD-2024-NNNNNN, sequential",
+    "order_date": "uniform over 2024-01-01..2024-12-30",
+    "status": "delivered/cancelled/unavailable/shipped/processing; orders after 2024-12-15 cannot be delivered",
+    "delivery": "estimated = order + 3..12 days; ~22% base late probability scaled by state factor (1.7 north, 0.85 southeast)",
+    "review_score": "1..5, lower distribution when late; ~18% missing on delivered orders",
+    "items": "1..3 per order, product sampled from 8 categories, quantity 1..3, price = list price x 0.85..1.15",
+    "payment": "type weighted credit_card 55, boleto 22, voucher 8, debit_card 15; installments 1..10 on credit card only",
+    "cancellation": "probability rises with installment band (4.5% -> 13%) and varies by payment type",
+    "payment_total": "sum(quantity * unit_price + freight)"
+  },
+  "injected_defects": {
+    "status_whitespace": 100,
+    "order_id_whitespace": 80,
+    "state_variants": 200,
+    "order_date_dd_mm_yyyy": 120,
+    "delivered_date_dd_mm_yyyy": 30,
+    "item_category_variants": 250,
+    "product_category_variants": 25,
+    "missing_item_category": 12,
+    "invalid_quantity": 30,
+    "negative_unit_price": 20,
+    "broken_product_reference": 15,
+    "delivered_before_order": 20,
+    "review_score_out_of_range": 15,
+    "zero_installments": 18,
+    "missing_estimated_date": 30,
+    "missing_delivered_date": 20,
+    "payment_total_mismatch": 50,
+    "duplicate_documents": 150
+  },
+  "note": "Counts above are the number of records deliberately touched. Observed counts after cleaning may differ where one record was touched twice."
+}

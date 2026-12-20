@@ -1,0 +1,93 @@
+{
+  "headline": [
+    {
+      "orders": 11972,
+      "delivered_orders": 9290,
+      "cancelled_orders": 684,
+      "revenue": 19341492.32
+    }
+  ],
+  "delivery_rate": [
+    {
+      "population": 9220,
+      "late_orders": 2012,
+      "late_rate_pct": 21.82
+    }
+  ],
+  "top_late_states": [
+    {
+      "delivered_orders": 203,
+      "late_orders": 70,
+      "state": "PA",
+      "late_rate_pct": 34.48
+    },
+    {
+      "delivered_orders": 295,
+      "late_orders": 97,
+      "state": "CE",
+      "late_rate_pct": 32.88
+    },
+    {
+      "delivered_orders": 418,
+      "late_orders": 126,
+      "state": "BA",
+      "late_rate_pct": 30.14
+    },
+    {
+      "delivered_orders": 297,
+      "late_orders": 89,
+      "state": "PE",
+      "late_rate_pct": 29.97
+    },
+    {
+      "delivered_orders": 287,
+      "late_orders": 68,
+      "state": "GO",
+      "late_rate_pct": 23.69
+    }
+  ],
+  "cancellation_bands": [
+    {
+      "orders": 8934,
+      "cancelled": 422,
+      "band_low": 1,
+      "cancellation_rate_pct": 4.72,
+      "cancelled_value": 709434.06
+    },
+    {
+      "orders": 1720,
+      "cancelled": 119,
+      "band_low": 2,
+      "cancellation_rate_pct": 6.92,
+      "cancelled_value": 172660.31
+    },
+    {
+      "orders": 964,
+      "cancelled": 98,
+      "band_low": 4,
+      "cancellation_rate_pct": 10.17,
+      "cancelled_value": 138749.96
+    },
+    {
+      "orders": 354,
+      "cancelled": 45,
+      "band_low": 7,
+      "cancellation_rate_pct": 12.71,
+      "cancelled_value": 75941.1
+    }
+  ],
+  "review_split": [
+    {
+      "orders": 2012,
+      "reviewed_orders": 1629,
+      "outcome": "late",
+      "avg_review_score": 3.101
+    },
+    {
+      "orders": 7208,
+      "reviewed_orders": 5935,
+      "outcome": "on_time",
+      "avg_review_score": 4.209
+    }
+  ]
+}

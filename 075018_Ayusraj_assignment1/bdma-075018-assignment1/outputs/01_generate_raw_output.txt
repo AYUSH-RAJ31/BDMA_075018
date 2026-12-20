@@ -1,0 +1,9 @@
+==================================
+RAW DATA GENERATION COMPLETED
+==================================
+Customers inserted: 51
+Loans inserted: 80
+Database: bank_loan_assignment1
+Seed: 20261212
+Dataset label: SYNTHETIC (not real bank data)
+==================================

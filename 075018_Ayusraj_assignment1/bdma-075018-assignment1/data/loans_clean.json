@@ -1,0 +1,2696 @@
+[
+  {
+    "loan_id": "L001",
+    "customer_id": "C015",
+    "loan_type": "Auto",
+    "amount": 500875,
+    "interest_rate": 10.71,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 100175,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 100175,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 100175,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 100175,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 100175,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L002",
+    "customer_id": "C026",
+    "loan_type": "Home",
+    "amount": 236592,
+    "interest_rate": 9.78,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 78864,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 78864,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 78864,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L003",
+    "customer_id": "C045",
+    "loan_type": "Home",
+    "amount": 499411,
+    "interest_rate": 14.71,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 249706,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 249706,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L004",
+    "customer_id": "C047",
+    "loan_type": "Personal",
+    "amount": 358122,
+    "interest_rate": 11.03,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 71624,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 71624,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 71624,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 71624,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 71624,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L005",
+    "customer_id": "C033",
+    "loan_type": "Auto",
+    "amount": 2196027,
+    "interest_rate": 7.58,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 439205,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 439205,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 439205,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 439205,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 439205,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L006",
+    "customer_id": "C011",
+    "loan_type": "Home",
+    "amount": 1714424,
+    "interest_rate": 12.19,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 857212,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 857212,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L007",
+    "customer_id": "C048",
+    "loan_type": "Home",
+    "amount": 295170,
+    "interest_rate": 9.35,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 147585,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 147585,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L008",
+    "customer_id": "C018",
+    "loan_type": "Education",
+    "amount": 786918,
+    "interest_rate": 8.9,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 157384,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 157384,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 157384,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 157384,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 157384,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L009",
+    "customer_id": "C011",
+    "loan_type": "Home",
+    "amount": 1222997,
+    "interest_rate": 14.89,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 244599,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 244599,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 244599,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 244599,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 244599,
+        "status": "Late",
+        "paid_date": "2026-06-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L010",
+    "customer_id": "C011",
+    "loan_type": "Personal",
+    "amount": 420224,
+    "interest_rate": 12.19,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 105056,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 105056,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 105056,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 105056,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L011",
+    "customer_id": "C008",
+    "loan_type": "Home",
+    "amount": 2306895,
+    "interest_rate": 14.44,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 768965,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 768965,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 768965,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L012",
+    "customer_id": "C023",
+    "loan_type": "Auto",
+    "amount": 2302465,
+    "interest_rate": 9.33,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 575616,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 575616,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 575616,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 575616,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L013",
+    "customer_id": "C039",
+    "loan_type": "Auto",
+    "amount": 2195274,
+    "interest_rate": 12.2,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 731758,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 731758,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 731758,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L014",
+    "customer_id": "C038",
+    "loan_type": "Personal",
+    "amount": 1843890,
+    "interest_rate": 11.68,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 368778,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 368778,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 368778,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 368778,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 368778,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L015",
+    "customer_id": "C048",
+    "loan_type": "Education",
+    "amount": 1982666,
+    "interest_rate": 8.02,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 991333,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 991333,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L016",
+    "customer_id": "C012",
+    "loan_type": "Home",
+    "amount": 1357193,
+    "interest_rate": 13.07,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 452398,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 452398,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 452398,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L017",
+    "customer_id": "C029",
+    "loan_type": "Home",
+    "amount": 1531309,
+    "interest_rate": 7.53,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 382827,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 382827,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 382827,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 382827,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L018",
+    "customer_id": "C029",
+    "loan_type": "Home",
+    "amount": 366985,
+    "interest_rate": 13.95,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 73397,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 73397,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 73397,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 73397,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 73397,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L019",
+    "customer_id": "C043",
+    "loan_type": "Personal",
+    "amount": 1257232,
+    "interest_rate": 13.72,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 314308,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 314308,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 314308,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 314308,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L020",
+    "customer_id": "C013",
+    "loan_type": "Personal",
+    "amount": 1563019,
+    "interest_rate": 13.43,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 390755,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 390755,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 390755,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 390755,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L021",
+    "customer_id": "C007",
+    "loan_type": "Personal",
+    "amount": 2114026,
+    "interest_rate": 11.59,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 422805,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 422805,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 422805,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 422805,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 422805,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L022",
+    "customer_id": "C007",
+    "loan_type": "Home",
+    "amount": 2458769,
+    "interest_rate": 8.39,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 614692,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 614692,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 614692,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 614692,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L023",
+    "customer_id": "C037",
+    "loan_type": "Auto",
+    "amount": 1716617,
+    "interest_rate": 9.81,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 858309,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 858309,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L024",
+    "customer_id": "C002",
+    "loan_type": "Home",
+    "amount": 1311743,
+    "interest_rate": 12.64,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 437248,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 437248,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 437248,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L025",
+    "customer_id": "C042",
+    "loan_type": "Personal",
+    "amount": 2167701,
+    "interest_rate": 10.67,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 722567,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 722567,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 722567,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L026",
+    "customer_id": "C036",
+    "loan_type": "Education",
+    "amount": 2487841,
+    "interest_rate": 7.78,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 621960,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 621960,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 621960,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 621960,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L027",
+    "customer_id": "C034",
+    "loan_type": "Education",
+    "amount": 1149871,
+    "interest_rate": 14.94,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 287468,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 287468,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 287468,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 287468,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L028",
+    "customer_id": "C001",
+    "loan_type": "Home",
+    "amount": 198060,
+    "interest_rate": 12.91,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 99030,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 99030,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L029",
+    "customer_id": "C041",
+    "loan_type": "Education",
+    "amount": 404085,
+    "interest_rate": 8.96,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 134695,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 134695,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 134695,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L030",
+    "customer_id": "C008",
+    "loan_type": "Education",
+    "amount": 344489,
+    "interest_rate": 14.81,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 86122,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 86122,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 86122,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 86122,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L031",
+    "customer_id": "C045",
+    "loan_type": "Auto",
+    "amount": 870175,
+    "interest_rate": 12.23,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 174035,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 174035,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 174035,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 174035,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 174035,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L032",
+    "customer_id": "C004",
+    "loan_type": "Education",
+    "amount": 1907203,
+    "interest_rate": 10.25,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 953602,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 953602,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L033",
+    "customer_id": "C020",
+    "loan_type": "Home",
+    "amount": 727106,
+    "interest_rate": 10.6,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 145421,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 145421,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 145421,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 145421,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 145421,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L034",
+    "customer_id": "C046",
+    "loan_type": "Education",
+    "amount": 420203,
+    "interest_rate": 11.02,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 84041,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 84041,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 84041,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 84041,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 84041,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L035",
+    "customer_id": "C034",
+    "loan_type": "Home",
+    "amount": 211347,
+    "interest_rate": 13.12,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 70449,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 70449,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 70449,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L036",
+    "customer_id": "C038",
+    "loan_type": "Auto",
+    "amount": 992030,
+    "interest_rate": 8.47,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 248008,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 248008,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 248008,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 248008,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L037",
+    "customer_id": "C032",
+    "loan_type": "Education",
+    "amount": 835964,
+    "interest_rate": 14.7,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 208991,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 208991,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 208991,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 208991,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L038",
+    "customer_id": "C011",
+    "loan_type": "Home",
+    "amount": 1656005,
+    "interest_rate": 13.64,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 552002,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 552002,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 552002,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L039",
+    "customer_id": "C019",
+    "loan_type": "Auto",
+    "amount": 653622,
+    "interest_rate": 14,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 163406,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 163406,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 163406,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 163406,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L040",
+    "customer_id": "C033",
+    "loan_type": "Home",
+    "amount": 1245092,
+    "interest_rate": 7.53,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 249018,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 249018,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 249018,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 249018,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 249018,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L041",
+    "customer_id": "C027",
+    "loan_type": "Auto",
+    "amount": 446179,
+    "interest_rate": 9.37,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 148726,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 148726,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 148726,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L042",
+    "customer_id": "C024",
+    "loan_type": "Personal",
+    "amount": 430982,
+    "interest_rate": 11.72,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 143661,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 143661,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 143661,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L043",
+    "customer_id": "C012",
+    "loan_type": "Auto",
+    "amount": 1738485,
+    "interest_rate": 12.79,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 347697,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 347697,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 347697,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 347697,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 347697,
+        "status": "Late",
+        "paid_date": "2026-06-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L044",
+    "customer_id": "C020",
+    "loan_type": "Education",
+    "amount": 1898975,
+    "interest_rate": 10.5,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 949488,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 949488,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L045",
+    "customer_id": "C033",
+    "loan_type": "Personal",
+    "amount": 807222,
+    "interest_rate": 10.47,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 269074,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 269074,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 269074,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L046",
+    "customer_id": "C031",
+    "loan_type": "Personal",
+    "amount": 2021795,
+    "interest_rate": 14.35,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 673932,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 673932,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 673932,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L047",
+    "customer_id": "C035",
+    "loan_type": "Personal",
+    "amount": 242576,
+    "interest_rate": 8.23,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 121288,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 121288,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L048",
+    "customer_id": "C024",
+    "loan_type": "Home",
+    "amount": 1213998,
+    "interest_rate": 12.17,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 242800,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 242800,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 242800,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 242800,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 242800,
+        "status": "Late",
+        "paid_date": "2026-06-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L049",
+    "customer_id": "C006",
+    "loan_type": "Education",
+    "amount": 621100,
+    "interest_rate": 9.52,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 155275,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 155275,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 155275,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 155275,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L050",
+    "customer_id": "C001",
+    "loan_type": "Personal",
+    "amount": 1594454,
+    "interest_rate": 12.09,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 797227,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 797227,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L051",
+    "customer_id": "C041",
+    "loan_type": "Home",
+    "amount": 221968,
+    "interest_rate": 12.85,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 55492,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 55492,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 55492,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 55492,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L052",
+    "customer_id": "C013",
+    "loan_type": "Education",
+    "amount": 164342,
+    "interest_rate": 11.84,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 82171,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 82171,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L053",
+    "customer_id": "C008",
+    "loan_type": "Personal",
+    "amount": 1348922,
+    "interest_rate": 11.9,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 269784,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 269784,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 269784,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 269784,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 269784,
+        "status": "Late",
+        "paid_date": "2026-06-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L054",
+    "customer_id": "C046",
+    "loan_type": "Education",
+    "amount": 277552,
+    "interest_rate": 9.34,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 92517,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 92517,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 92517,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L055",
+    "customer_id": "C004",
+    "loan_type": "Auto",
+    "amount": 1550932,
+    "interest_rate": 10.1,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 310186,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 310186,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 310186,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 310186,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 310186,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L056",
+    "customer_id": "C048",
+    "loan_type": "Personal",
+    "amount": 1282849,
+    "interest_rate": 7.81,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 427616,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 427616,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 427616,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L057",
+    "customer_id": "C048",
+    "loan_type": "Auto",
+    "amount": 719331,
+    "interest_rate": 13.57,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 239777,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 239777,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 239777,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L058",
+    "customer_id": "C009",
+    "loan_type": "Auto",
+    "amount": 1443183,
+    "interest_rate": 12.99,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 360796,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 360796,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 360796,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 360796,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L059",
+    "customer_id": "C018",
+    "loan_type": "Home",
+    "amount": 1109907,
+    "interest_rate": 8.8,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 554954,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 554954,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L060",
+    "customer_id": "C036",
+    "loan_type": "Home",
+    "amount": 644868,
+    "interest_rate": 9.44,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 161217,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 161217,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 161217,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 161217,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L061",
+    "customer_id": "C018",
+    "loan_type": "Auto",
+    "amount": 1943972,
+    "interest_rate": 10,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 971986,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 971986,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L062",
+    "customer_id": "C002",
+    "loan_type": "Personal",
+    "amount": 830271,
+    "interest_rate": 9.29,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 207568,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 207568,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 207568,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 207568,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L063",
+    "customer_id": "C005",
+    "loan_type": "Personal",
+    "amount": 1208314,
+    "interest_rate": 14.77,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 241663,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 241663,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 241663,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 241663,
+        "status": "Paid",
+        "paid_date": "2026-05-14"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 241663,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L064",
+    "customer_id": "C003",
+    "loan_type": "Auto",
+    "amount": 355146,
+    "interest_rate": 8.9,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 88787,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 88787,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 88787,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 88787,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L065",
+    "customer_id": "C042",
+    "loan_type": "Home",
+    "amount": 2166263,
+    "interest_rate": 8.52,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 1083132,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 1083132,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L066",
+    "customer_id": "C032",
+    "loan_type": "Personal",
+    "amount": 759483,
+    "interest_rate": 14.78,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 379742,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 379742,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L067",
+    "customer_id": "C044",
+    "loan_type": "Education",
+    "amount": 1311336,
+    "interest_rate": 13.3,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 655668,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 655668,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L068",
+    "customer_id": "C001",
+    "loan_type": "Home",
+    "amount": 1006478,
+    "interest_rate": 10.96,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 503239,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 503239,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L069",
+    "customer_id": "C043",
+    "loan_type": "Personal",
+    "amount": 1638061,
+    "interest_rate": 11.14,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 819031,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 819031,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L070",
+    "customer_id": "C026",
+    "loan_type": "Education",
+    "amount": 2038844,
+    "interest_rate": 13.87,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 509711,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 509711,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 509711,
+        "status": "Late",
+        "paid_date": "2026-04-18"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 509711,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "loan_id": "L071",
+    "customer_id": "C048",
+    "loan_type": "Auto",
+    "amount": 2078364,
+    "interest_rate": 11.2,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 692788,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 692788,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 692788,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L072",
+    "customer_id": "C033",
+    "loan_type": "Personal",
+    "amount": 233274,
+    "interest_rate": 11.78,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 77758,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 77758,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 77758,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L073",
+    "customer_id": "C035",
+    "loan_type": "Personal",
+    "amount": 1745414,
+    "interest_rate": 9.49,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 872707,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 872707,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L074",
+    "customer_id": "C019",
+    "loan_type": "Home",
+    "amount": 1088047,
+    "interest_rate": 13.76,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 544024,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 544024,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L075",
+    "customer_id": "C002",
+    "loan_type": "Personal",
+    "amount": 2034465,
+    "interest_rate": 11.49,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 678155,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 678155,
+        "status": "Late",
+        "paid_date": "2026-03-18"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 678155,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L076",
+    "customer_id": "C013",
+    "loan_type": "Auto",
+    "amount": 167700,
+    "interest_rate": 11.92,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 83850,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 83850,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  },
+  {
+    "loan_id": "L077",
+    "customer_id": "C005",
+    "loan_type": "Home",
+    "amount": 985413,
+    "interest_rate": 13.52,
+    "status": "Active",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 197083,
+        "status": "Late",
+        "paid_date": "2026-02-18"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 197083,
+        "status": "Paid",
+        "paid_date": "2026-03-14"
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 197083,
+        "status": "Paid",
+        "paid_date": "2026-04-14"
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 197083,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 197083,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L078",
+    "customer_id": "C002",
+    "loan_type": "Education",
+    "amount": 215205,
+    "interest_rate": 10.07,
+    "status": "Defaulted",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 43041,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 43041,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 3,
+        "due_date": "2026-04-15",
+        "amount": 43041,
+        "status": "Pending",
+        "paid_date": null
+      },
+      {
+        "installment_no": 4,
+        "due_date": "2026-05-15",
+        "amount": 43041,
+        "status": "Late",
+        "paid_date": "2026-05-18"
+      },
+      {
+        "installment_no": 5,
+        "due_date": "2026-06-15",
+        "amount": 43041,
+        "status": "Paid",
+        "paid_date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "loan_id": "L079",
+    "customer_id": "C041",
+    "loan_type": "Home",
+    "amount": 454075,
+    "interest_rate": 12.92,
+    "status": "Closed",
+    "repayments": [
+      {
+        "installment_no": 1,
+        "due_date": "2026-02-15",
+        "amount": 227038,
+        "status": "Paid",
+        "paid_date": "2026-02-14"
+      },
+      {
+        "installment_no": 2,
+        "due_date": "2026-03-15",
+        "amount": 227038,
+        "status": "Pending",
+        "paid_date": null
+      }
+    ]
+  }
+]

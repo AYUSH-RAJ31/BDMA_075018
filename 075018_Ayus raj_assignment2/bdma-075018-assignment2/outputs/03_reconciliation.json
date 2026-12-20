@@ -1,0 +1,42 @@
+{
+  "order_counts": {
+    "total_orders": 11972,
+    "status_group_sum": 11972,
+    "delivered_orders": 9290,
+    "cancelled_orders": 684
+  },
+  "p1_delivery_rate": {
+    "population": 9220,
+    "late_orders": 2012,
+    "rate_from_counts_pct": 21.82,
+    "state_group_population_sum": 9220,
+    "state_group_late_sum": 2012,
+    "delivered_excluded_from_population": {
+      "delivered": 9290,
+      "missing_delivered_date": 40,
+      "missing_estimated_date": 30,
+      "excluded": 70
+    }
+  },
+  "p2_cancellation_rate": {
+    "population": 11972,
+    "cancelled_orders": 684,
+    "rate_from_counts_pct": 5.71,
+    "payment_type_population_sum": 11972,
+    "payment_type_cancelled_sum": 684,
+    "band_population_sum": 11972,
+    "band_cancelled_sum": 684,
+    "orders_excluded_from_population": 0
+  },
+  "money": {
+    "payment_total_sum": 19341492.32,
+    "item_arithmetic_sum": 19341492.32,
+    "cancelled_payment_value": 1096785.43,
+    "payment_equals_item_arithmetic": true
+  },
+  "products": {
+    "product_documents": 160,
+    "distinct_product_ids": 160,
+    "referenced_product_ids": 160
+  }
+}

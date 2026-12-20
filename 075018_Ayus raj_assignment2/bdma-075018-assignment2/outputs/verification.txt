@@ -1,0 +1,115 @@
+Independent verification: Python recomputation vs MongoDB aggregation outputs
+==============================================================================
+checks run: 109   passed: 109   failed: 0
+
+[PASS] order count: JSON vs 00_checks: python=11972  mongo=11972
+[PASS] order count: JSON vs status group sum: python=11972  mongo=11972
+[PASS] delivered count: JSON vs Mongo: python=9290  mongo=9290
+[PASS] cancelled count: JSON vs Mongo: python=684  mongo=684
+[PASS] P1 population: JSON vs pipeline: python=9220  mongo=9220
+[PASS] P1 late orders: JSON vs pipeline: python=2012  mongo=2012
+[PASS] P1 late rate: JSON vs pipeline: python=21.82  mongo=21.82
+[PASS] P1 population: JSON vs reconciliation: python=9220  mongo=9220
+[PASS] P1 late orders: JSON vs reconciliation: python=2012  mongo=2012
+[PASS] P1 late rate: JSON vs reconciliation: python=21.82  mongo=21.82
+[PASS] P1 state population sum: python=9220  mongo=9220
+[PASS] P1 state late sum: python=2012  mongo=2012
+[PASS] P1 ranked states: row count: python=12  mongo=12
+[PASS] P1 state PA: volume: python=203  mongo=203
+[PASS] P1 state PA: late: python=70  mongo=70
+[PASS] P1 state PA: rate: python=34.48  mongo=34.48
+[PASS] P1 state CE: volume: python=295  mongo=295
+[PASS] P1 state CE: late: python=97  mongo=97
+[PASS] P1 state CE: rate: python=32.88  mongo=32.88
+[PASS] P1 state BA: volume: python=418  mongo=418
+[PASS] P1 state BA: late: python=126  mongo=126
+[PASS] P1 state BA: rate: python=30.14  mongo=30.14
+[PASS] P1 state PE: volume: python=297  mongo=297
+[PASS] P1 state PE: late: python=89  mongo=89
+[PASS] P1 state PE: rate: python=29.97  mongo=29.97
+[PASS] P1 state GO: volume: python=287  mongo=287
+[PASS] P1 state GO: late: python=68  mongo=68
+[PASS] P1 state GO: rate: python=23.69  mongo=23.69
+[PASS] P1 state RJ: volume: python=1122  mongo=1122
+[PASS] P1 state RJ: late: python=263  mongo=263
+[PASS] P1 state RJ: rate: python=23.44  mongo=23.44
+[PASS] P1 state RS: volume: python=652  mongo=652
+[PASS] P1 state RS: late: python=142  mongo=142
+[PASS] P1 state RS: rate: python=21.78  mongo=21.78
+[PASS] P1 state DF: volume: python=444  mongo=444
+[PASS] P1 state DF: late: python=92  mongo=92
+[PASS] P1 state DF: rate: python=20.72  mongo=20.72
+[PASS] P1 state MG: volume: python=1033  mongo=1033
+[PASS] P1 state MG: late: python=211  mongo=211
+[PASS] P1 state MG: rate: python=20.43  mongo=20.43
+[PASS] P1 state SP: volume: python=3046  mongo=3046
+[PASS] P1 state SP: late: python=564  mongo=564
+[PASS] P1 state SP: rate: python=18.52  mongo=18.52
+[PASS] P1 state SC: volume: python=401  mongo=401
+[PASS] P1 state SC: late: python=74  mongo=74
+[PASS] P1 state SC: rate: python=18.45  mongo=18.45
+[PASS] P1 state PR: volume: python=595  mongo=595
+[PASS] P1 state PR: late: python=108  mongo=108
+[PASS] P1 state PR: rate: python=18.15  mongo=18.15
+[PASS] P1 avg review late: python=3.101  mongo=3.101
+[PASS] P1 avg review on-time: python=4.209  mongo=4.209
+[PASS] P1 low review rate late: python=33.89  mongo=33.89
+[PASS] P1 low review rate on-time: python=9.18  mongo=9.18
+[PASS] P2 population: JSON vs pipeline: python=11972  mongo=11972
+[PASS] P2 cancelled: JSON vs pipeline: python=684  mongo=684
+[PASS] P2 rate: JSON vs pipeline: python=5.71  mongo=5.71
+[PASS] P2 population: JSON vs reconciliation: python=11972  mongo=11972
+[PASS] P2 cancelled: JSON vs reconciliation: python=684  mongo=684
+[PASS] P2 type population sum: python=11972  mongo=11972
+[PASS] P2 type cancelled sum: python=684  mongo=684
+[PASS] P2 band population sum: python=11972  mongo=11972
+[PASS] P2 band cancelled sum: python=684  mongo=684
+[PASS] P2 type credit_card: orders: python=6649  mongo=6649
+[PASS] P2 type credit_card: cancelled: python=423  mongo=423
+[PASS] P2 type boleto: orders: python=2635  mongo=2635
+[PASS] P2 type boleto: cancelled: python=161  mongo=161
+[PASS] P2 type voucher: orders: python=927  mongo=927
+[PASS] P2 type voucher: cancelled: python=36  mongo=36
+[PASS] P2 type debit_card: orders: python=1761  mongo=1761
+[PASS] P2 type debit_card: cancelled: python=64  mongo=64
+[PASS] P2 band 1 installment: orders: python=8934  mongo=8934
+[PASS] P2 band 1 installment: cancelled: python=422  mongo=422
+[PASS] P2 band 1 installment: rate: python=4.72  mongo=4.72
+[PASS] P2 band 2-3 installments: orders: python=1720  mongo=1720
+[PASS] P2 band 2-3 installments: cancelled: python=119  mongo=119
+[PASS] P2 band 2-3 installments: rate: python=6.92  mongo=6.92
+[PASS] P2 band 4-6 installments: orders: python=964  mongo=964
+[PASS] P2 band 4-6 installments: cancelled: python=98  mongo=98
+[PASS] P2 band 4-6 installments: rate: python=10.17  mongo=10.17
+[PASS] P2 band 7-10 installments: orders: python=354  mongo=354
+[PASS] P2 band 7-10 installments: cancelled: python=45  mongo=45
+[PASS] P2 band 7-10 installments: rate: python=12.71  mongo=12.71
+[PASS] P2 credit band 1 installment: orders: python=3611  mongo=3611
+[PASS] P2 credit band 1 installment: cancelled: python=161  mongo=161
+[PASS] P2 credit band 1 installment: rate: python=4.46  mongo=4.46
+[PASS] P2 credit band 2-3 installments: orders: python=1720  mongo=1720
+[PASS] P2 credit band 2-3 installments: cancelled: python=119  mongo=119
+[PASS] P2 credit band 2-3 installments: rate: python=6.92  mongo=6.92
+[PASS] P2 credit band 4-6 installments: orders: python=964  mongo=964
+[PASS] P2 credit band 4-6 installments: cancelled: python=98  mongo=98
+[PASS] P2 credit band 4-6 installments: rate: python=10.17  mongo=10.17
+[PASS] P2 credit band 7-10 installments: orders: python=354  mongo=354
+[PASS] P2 credit band 7-10 installments: cancelled: python=45  mongo=45
+[PASS] P2 credit band 7-10 installments: rate: python=12.71  mongo=12.71
+[PASS] money: payment total: python=19341492.32  mongo=19341492.32
+[PASS] money: item arithmetic: python=19341492.32  mongo=19341492.32
+[PASS] money: payment equals items: python=True  mongo=True
+[PASS] money: cancelled value: python=1096785.43  mongo=1096785.43
+[PASS] money: clean summary total: python=19341492.32  mongo=19341492.32
+[PASS] facet headline orders: python=11972  mongo=11972
+[PASS] facet late rate: python=21.82  mongo=21.82
+[PASS] facet top state 1: python=PA  mongo=PA
+[PASS] facet top state 1 rate: python=34.48  mongo=34.48
+[PASS] facet top state 1 volume: python=203  mongo=203
+[PASS] facet band 1: rate: python=4.72  mongo=4.72
+[PASS] facet band 2: rate: python=6.92  mongo=6.92
+[PASS] facet band 4: rate: python=10.17  mongo=10.17
+[PASS] facet band 7: rate: python=12.71  mongo=12.71
+[PASS] facet avg review late: python=3.101  mongo=3.101
+
+Result: ALL CHECKS PASSED

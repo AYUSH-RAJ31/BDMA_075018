@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "orders": 11972,
+    "products": 160
+  },
+  "duplicate_order_ids": [],
+  "missing_values": [
+    {
+      "total": 11972,
+      "missing_delivered_date": 2722,
+      "missing_estimated_date": 30,
+      "missing_review_score": 4275,
+      "delivered_missing_delivered_date": 40
+    }
+  ],
+  "status_distribution": [
+    {
+      "orders": 9290,
+      "status": "delivered"
+    },
+    {
+      "orders": 850,
+      "status": "shipped"
+    },
+    {
+      "orders": 765,
+      "status": "processing"
+    },
+    {
+      "orders": 684,
+      "status": "cancelled"
+    },
+    {
+      "orders": 383,
+      "status": "unavailable"
+    }
+  ],
+  "invalid_values": [
+    {
+      "item_rows": 18245,
+      "quantity_below_one": 0,
+      "unit_price_not_positive": 0,
+      "negative_freight": 0
+    }
+  ],
+  "review_out_of_range": 0,
+  "invalid_installments": 0,
+  "delivered_before_order": 0,
+  "broken_product_references": [],
+  "payment_total_mismatches": [],
+  "date_format_issues": 0,
+  "categories": [
+    "auto",
+    "beauty",
+    "electronics",
+    "fashion",
+    "furniture",
+    "home_garden",
+    "sports",
+    "toys"
+  ],
+  "states": [
+    "AM",
+    "BA",
+    "CE",
+    "DF",
+    "ES",
+    "GO",
+    "MG",
+    "MT",
+    "PA",
+    "PE",
+    "PR",
+    "RJ",
+    "RS",
+    "SC",
+    "SP"
+  ],
+  "payment_types": [
+    "boleto",
+    "credit_card",
+    "debit_card",
+    "voucher"
+  ],
+  "status_count_reconciliation": [
+    {
+      "status_sum": 11972
+    }
+  ]
+}

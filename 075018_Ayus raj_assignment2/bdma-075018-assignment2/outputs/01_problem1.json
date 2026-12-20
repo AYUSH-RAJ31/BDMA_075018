@@ -1,0 +1,204 @@
+{
+  "population": [
+    {
+      "delivered_orders_with_valid_dates": 9220,
+      "late_orders": 2012,
+      "late_rate_pct": 21.82
+    }
+  ],
+  "by_state_unfiltered": [
+    {
+      "delivered_orders": 106,
+      "late_orders": 39,
+      "state": "AM"
+    },
+    {
+      "delivered_orders": 156,
+      "late_orders": 37,
+      "state": "MT"
+    },
+    {
+      "delivered_orders": 165,
+      "late_orders": 32,
+      "state": "ES"
+    }
+  ],
+  "by_state": [
+    {
+      "delivered_orders": 203,
+      "late_orders": 70,
+      "state": "PA",
+      "late_rate_pct": 34.48,
+      "avg_days_late": 4.34
+    },
+    {
+      "delivered_orders": 295,
+      "late_orders": 97,
+      "state": "CE",
+      "late_rate_pct": 32.88,
+      "avg_days_late": 3.87
+    },
+    {
+      "delivered_orders": 418,
+      "late_orders": 126,
+      "state": "BA",
+      "late_rate_pct": 30.14,
+      "avg_days_late": 3.71
+    },
+    {
+      "delivered_orders": 297,
+      "late_orders": 89,
+      "state": "PE",
+      "late_rate_pct": 29.97,
+      "avg_days_late": 3.74
+    },
+    {
+      "delivered_orders": 287,
+      "late_orders": 68,
+      "state": "GO",
+      "late_rate_pct": 23.69,
+      "avg_days_late": 2.99
+    },
+    {
+      "delivered_orders": 1122,
+      "late_orders": 263,
+      "state": "RJ",
+      "late_rate_pct": 23.44,
+      "avg_days_late": 3.77
+    },
+    {
+      "delivered_orders": 652,
+      "late_orders": 142,
+      "state": "RS",
+      "late_rate_pct": 21.78,
+      "avg_days_late": 4.2
+    },
+    {
+      "delivered_orders": 444,
+      "late_orders": 92,
+      "state": "DF",
+      "late_rate_pct": 20.72,
+      "avg_days_late": 3.49
+    },
+    {
+      "delivered_orders": 1033,
+      "late_orders": 211,
+      "state": "MG",
+      "late_rate_pct": 20.43,
+      "avg_days_late": 3.72
+    },
+    {
+      "delivered_orders": 3046,
+      "late_orders": 564,
+      "state": "SP",
+      "late_rate_pct": 18.52,
+      "avg_days_late": 3.68
+    },
+    {
+      "delivered_orders": 401,
+      "late_orders": 74,
+      "state": "SC",
+      "late_rate_pct": 18.45,
+      "avg_days_late": 3.95
+    },
+    {
+      "delivered_orders": 595,
+      "late_orders": 108,
+      "state": "PR",
+      "late_rate_pct": 18.15,
+      "avg_days_late": 3.71
+    }
+  ],
+  "monthly": [
+    {
+      "delivered_orders": 830,
+      "late_orders": 182,
+      "month": "2024-01",
+      "late_rate_pct": 21.93
+    },
+    {
+      "delivered_orders": 731,
+      "late_orders": 151,
+      "month": "2024-02",
+      "late_rate_pct": 20.66
+    },
+    {
+      "delivered_orders": 777,
+      "late_orders": 164,
+      "month": "2024-03",
+      "late_rate_pct": 21.11
+    },
+    {
+      "delivered_orders": 794,
+      "late_orders": 180,
+      "month": "2024-04",
+      "late_rate_pct": 22.67
+    },
+    {
+      "delivered_orders": 836,
+      "late_orders": 184,
+      "month": "2024-05",
+      "late_rate_pct": 22.01
+    },
+    {
+      "delivered_orders": 793,
+      "late_orders": 163,
+      "month": "2024-06",
+      "late_rate_pct": 20.55
+    },
+    {
+      "delivered_orders": 832,
+      "late_orders": 184,
+      "month": "2024-07",
+      "late_rate_pct": 22.12
+    },
+    {
+      "delivered_orders": 790,
+      "late_orders": 178,
+      "month": "2024-08",
+      "late_rate_pct": 22.53
+    },
+    {
+      "delivered_orders": 792,
+      "late_orders": 160,
+      "month": "2024-09",
+      "late_rate_pct": 20.2
+    },
+    {
+      "delivered_orders": 871,
+      "late_orders": 199,
+      "month": "2024-10",
+      "late_rate_pct": 22.85
+    },
+    {
+      "delivered_orders": 818,
+      "late_orders": 178,
+      "month": "2024-11",
+      "late_rate_pct": 21.76
+    },
+    {
+      "delivered_orders": 356,
+      "late_orders": 89,
+      "month": "2024-12",
+      "late_rate_pct": 25
+    }
+  ],
+  "review_comparison": [
+    {
+      "orders": 2012,
+      "reviewed_orders": 1629,
+      "low_reviews": 552,
+      "outcome": "late",
+      "avg_review_score": 3.101,
+      "low_review_rate_pct": 33.89
+    },
+    {
+      "orders": 7208,
+      "reviewed_orders": 5935,
+      "low_reviews": 545,
+      "outcome": "on_time",
+      "avg_review_score": 4.209,
+      "low_review_rate_pct": 9.18
+    }
+  ]
+}

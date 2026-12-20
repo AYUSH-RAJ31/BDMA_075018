@@ -1,0 +1,45 @@
+
+========== DATA AUDIT STARTED ==========
+Raw customers: 51
+Raw loans: 80
+
+========== CUSTOMER AUDIT ==========
+Duplicate customer IDs: 1
+Missing income records: 2
+Invalid income records: 2
+Invalid credit scores: 1
+City formatting issues: 1
+Unknown city names: 0
+Missing required customer fields: 0
+Invalid created_at dates: 0
+
+========== LOAN AUDIT ==========
+Duplicate loan IDs: 0
+Invalid loan types: 2
+Invalid loan statuses: 0
+String loan amounts: 1
+Invalid loan amounts: 0
+Invalid interest rates: 1
+Orphan loan references: 1
+Invalid installment sequences: 0
+Invalid repayment statuses: 0
+Invalid repayment dates: 0
+Inconsistent repayment totals: 0
+
+========== CLEANING RESULTS ==========
+Clean customers: 50
+Clean loans: 79
+Median income used: 114254.5
+
+========== FINAL VALIDATION ==========
+Remaining duplicate customers: 0
+Remaining duplicate loans: 0
+Remaining orphan loans: 0
+Remaining missing income: 0
+Remaining invalid credit scores: 0
+Remaining invalid loan amounts: 0
+Remaining invalid interest rates: 0
+Remaining invalid dates: 0
+Remaining inconsistent repayment totals: 0
+
+========== AUDIT AND CLEANING COMPLETED ==========

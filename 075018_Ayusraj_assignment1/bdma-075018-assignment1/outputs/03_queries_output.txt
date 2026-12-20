@@ -1,0 +1,1217 @@
+
+==================================
+BANK LOAN DATABASE - QUERY RESULTS
+==================================
+
+QUERY 1: Display first 5 customers
+Interpretation: confirms the clean customer documents and their fields.
+[
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0ce2'),
+    customer_id: 'C001',
+    name: 'Arjun Sharma',
+    city: 'Bengaluru',
+    monthly_income: 120211,
+    credit_score: 820,
+    created_at: '2026-01-01'
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0ce3'),
+    customer_id: 'C002',
+    name: 'Simran Reddy',
+    city: 'Kolkata',
+    monthly_income: 108109,
+    credit_score: 806,
+    created_at: '2026-01-01'
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0ce4'),
+    customer_id: 'C003',
+    name: 'Kavya Gupta',
+    city: 'Delhi',
+    monthly_income: 174924,
+    credit_score: 587,
+    created_at: '2026-01-01'
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0ce5'),
+    customer_id: 'C004',
+    name: 'Kavya Reddy',
+    city: 'Bengaluru',
+    monthly_income: 161132,
+    credit_score: 710,
+    created_at: '2026-01-01'
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0ce6'),
+    customer_id: 'C005',
+    name: 'Amit Patel',
+    city: 'Delhi',
+    monthly_income: 32999,
+    credit_score: 716,
+    created_at: '2026-01-01'
+  }
+]
+
+QUERY 2: Customers from Delhi
+Interpretation: filters on city and projects only the needed fields.
+[
+  {
+    customer_id: 'C003',
+    name: 'Kavya Gupta',
+    city: 'Delhi'
+  },
+  {
+    customer_id: 'C005',
+    name: 'Amit Patel',
+    city: 'Delhi'
+  },
+  {
+    customer_id: 'C015',
+    name: 'Arjun Mehta',
+    city: 'Delhi'
+  },
+  {
+    customer_id: 'C022',
+    name: 'Rahul Patel',
+    city: 'Delhi'
+  },
+  {
+    customer_id: 'C032',
+    name: 'Pooja Reddy',
+    city: 'Delhi'
+  },
+  {
+    customer_id: 'C038',
+    name: 'Priya Sharma',
+    city: 'Delhi'
+  },
+  {
+    customer_id: 'C044',
+    name: 'Aarav Gupta',
+    city: 'Delhi'
+  }
+]
+
+QUERY 3: Customers with credit score above 750
+Interpretation: shows high-credit customers; C012 is capped at 850 after cleaning.
+[
+  {
+    customer_id: 'C012',
+    name: 'Vikram Jain',
+    credit_score: 850
+  },
+  {
+    customer_id: 'C013',
+    name: 'Rohan Singh',
+    credit_score: 850
+  },
+  {
+    customer_id: 'C018',
+    name: 'Isha Reddy',
+    credit_score: 849
+  },
+  {
+    customer_id: 'C009',
+    name: 'Ananya Kumar',
+    credit_score: 831
+  },
+  {
+    customer_id: 'C023',
+    name: 'Kavya Sharma',
+    credit_score: 828
+  },
+  {
+    customer_id: 'C035',
+    name: 'Isha Mehta',
+    credit_score: 828
+  },
+  {
+    customer_id: 'C001',
+    name: 'Arjun Sharma',
+    credit_score: 820
+  },
+  {
+    customer_id: 'C002',
+    name: 'Simran Reddy',
+    credit_score: 806
+  },
+  {
+    customer_id: 'C011',
+    name: 'Priya Patel',
+    credit_score: 801
+  },
+  {
+    customer_id: 'C045',
+    name: 'Rahul Verma',
+    credit_score: 787
+  },
+  {
+    customer_id: 'C047',
+    name: 'Rahul Verma',
+    credit_score: 785
+  },
+  {
+    customer_id: 'C043',
+    name: 'Rohan Jain',
+    credit_score: 783
+  },
+  {
+    customer_id: 'C037',
+    name: 'Pooja Kumar',
+    credit_score: 780
+  },
+  {
+    customer_id: 'C042',
+    name: 'Kavya Jain',
+    credit_score: 780
+  },
+  {
+    customer_id: 'C049',
+    name: 'Amit Jain',
+    credit_score: 780
+  },
+  {
+    customer_id: 'C026',
+    name: 'Ananya Sharma',
+    credit_score: 778
+  },
+  {
+    customer_id: 'C030',
+    name: 'Isha Mehta',
+    credit_score: 767
+  }
+]
+
+QUERY 4: Top 5 customers by monthly income
+Interpretation: ranks customers by income, highest first.
+[
+  {
+    customer_id: 'C049',
+    name: 'Amit Jain',
+    monthly_income: 196722
+  },
+  {
+    customer_id: 'C031',
+    name: 'Kavya Singh',
+    monthly_income: 193664
+  },
+  {
+    customer_id: 'C023',
+    name: 'Kavya Sharma',
+    monthly_income: 190329
+  },
+  {
+    customer_id: 'C015',
+    name: 'Arjun Mehta',
+    monthly_income: 185834
+  },
+  {
+    customer_id: 'C016',
+    name: 'Rahul Singh',
+    monthly_income: 183289
+  }
+]
+
+QUERY 5: Total number of customers
+Interpretation: should equal 50 after removing the duplicate C001.
+50
+
+QUERY 6: Active loans
+Interpretation: returns every loan whose status is Active, including its embedded repayments.
+[
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d1a'),
+    loan_id: 'L006',
+    customer_id: 'C011',
+    loan_type: 'Home',
+    amount: 1714424,
+    interest_rate: 12.19,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 857212,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 857212,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d1b'),
+    loan_id: 'L007',
+    customer_id: 'C048',
+    loan_type: 'Home',
+    amount: 295170,
+    interest_rate: 9.35,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 147585,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 147585,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d1c'),
+    loan_id: 'L008',
+    customer_id: 'C018',
+    loan_type: 'Education',
+    amount: 786918,
+    interest_rate: 8.9,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 157384,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 157384,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 157384,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 157384,
+        status: 'Late',
+        paid_date: '2026-05-18'
+      },
+      {
+        installment_no: 5,
+        due_date: '2026-06-15',
+        amount: 157384,
+        status: 'Paid',
+        paid_date: '2026-06-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d1d'),
+    loan_id: 'L009',
+    customer_id: 'C011',
+    loan_type: 'Home',
+    amount: 1222997,
+    interest_rate: 14.89,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 244599,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 244599,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 244599,
+        status: 'Late',
+        paid_date: '2026-04-18'
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 244599,
+        status: 'Late',
+        paid_date: '2026-05-18'
+      },
+      {
+        installment_no: 5,
+        due_date: '2026-06-15',
+        amount: 244599,
+        status: 'Late',
+        paid_date: '2026-06-18'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d24'),
+    loan_id: 'L016',
+    customer_id: 'C012',
+    loan_type: 'Home',
+    amount: 1357193,
+    interest_rate: 13.07,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 452398,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 452398,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 452398,
+        status: 'Pending',
+        paid_date: null
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d2a'),
+    loan_id: 'L022',
+    customer_id: 'C007',
+    loan_type: 'Home',
+    amount: 2458769,
+    interest_rate: 8.39,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 614692,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 614692,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 614692,
+        status: 'Paid',
+        paid_date: '2026-04-14'
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 614692,
+        status: 'Late',
+        paid_date: '2026-05-18'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d2d'),
+    loan_id: 'L025',
+    customer_id: 'C042',
+    loan_type: 'Personal',
+    amount: 2167701,
+    interest_rate: 10.67,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 722567,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 722567,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 722567,
+        status: 'Pending',
+        paid_date: null
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d35'),
+    loan_id: 'L033',
+    customer_id: 'C020',
+    loan_type: 'Home',
+    amount: 727106,
+    interest_rate: 10.6,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 145421,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 145421,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 145421,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 145421,
+        status: 'Paid',
+        paid_date: '2026-05-14'
+      },
+      {
+        installment_no: 5,
+        due_date: '2026-06-15',
+        amount: 145421,
+        status: 'Pending',
+        paid_date: null
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d3a'),
+    loan_id: 'L038',
+    customer_id: 'C011',
+    loan_type: 'Home',
+    amount: 1656005,
+    interest_rate: 13.64,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 552002,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 552002,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 552002,
+        status: 'Paid',
+        paid_date: '2026-04-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d46'),
+    loan_id: 'L050',
+    customer_id: 'C001',
+    loan_type: 'Personal',
+    amount: 1594454,
+    interest_rate: 12.09,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 797227,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 797227,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d48'),
+    loan_id: 'L052',
+    customer_id: 'C013',
+    loan_type: 'Education',
+    amount: 164342,
+    interest_rate: 11.84,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 82171,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 82171,
+        status: 'Pending',
+        paid_date: null
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d4a'),
+    loan_id: 'L054',
+    customer_id: 'C046',
+    loan_type: 'Education',
+    amount: 277552,
+    interest_rate: 9.34,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 92517,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 92517,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 92517,
+        status: 'Late',
+        paid_date: '2026-04-18'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d4b'),
+    loan_id: 'L055',
+    customer_id: 'C004',
+    loan_type: 'Auto',
+    amount: 1550932,
+    interest_rate: 10.1,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 310186,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 310186,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 310186,
+        status: 'Late',
+        paid_date: '2026-04-18'
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 310186,
+        status: 'Late',
+        paid_date: '2026-05-18'
+      },
+      {
+        installment_no: 5,
+        due_date: '2026-06-15',
+        amount: 310186,
+        status: 'Paid',
+        paid_date: '2026-06-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d4c'),
+    loan_id: 'L056',
+    customer_id: 'C048',
+    loan_type: 'Personal',
+    amount: 1282849,
+    interest_rate: 7.81,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 427616,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 427616,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 427616,
+        status: 'Paid',
+        paid_date: '2026-04-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d54'),
+    loan_id: 'L064',
+    customer_id: 'C003',
+    loan_type: 'Auto',
+    amount: 355146,
+    interest_rate: 8.9,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 88787,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 88787,
+        status: 'Late',
+        paid_date: '2026-03-18'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 88787,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 88787,
+        status: 'Late',
+        paid_date: '2026-05-18'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d56'),
+    loan_id: 'L066',
+    customer_id: 'C032',
+    loan_type: 'Personal',
+    amount: 759483,
+    interest_rate: 14.78,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 379742,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 379742,
+        status: 'Pending',
+        paid_date: null
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d58'),
+    loan_id: 'L068',
+    customer_id: 'C001',
+    loan_type: 'Home',
+    amount: 1006478,
+    interest_rate: 10.96,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 503239,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 503239,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d5d'),
+    loan_id: 'L073',
+    customer_id: 'C035',
+    loan_type: 'Personal',
+    amount: 1745414,
+    interest_rate: 9.49,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 872707,
+        status: 'Paid',
+        paid_date: '2026-02-14'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 872707,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b1e684ccd40a67134cb0d61'),
+    loan_id: 'L077',
+    customer_id: 'C005',
+    loan_type: 'Home',
+    amount: 985413,
+    interest_rate: 13.52,
+    status: 'Active',
+    repayments: [
+      {
+        installment_no: 1,
+        due_date: '2026-02-15',
+        amount: 197083,
+        status: 'Late',
+        paid_date: '2026-02-18'
+      },
+      {
+        installment_no: 2,
+        due_date: '2026-03-15',
+        amount: 197083,
+        status: 'Paid',
+        paid_date: '2026-03-14'
+      },
+      {
+        installment_no: 3,
+        due_date: '2026-04-15',
+        amount: 197083,
+        status: 'Paid',
+        paid_date: '2026-04-14'
+      },
+      {
+        installment_no: 4,
+        due_date: '2026-05-15',
+        amount: 197083,
+        status: 'Pending',
+        paid_date: null
+      },
+      {
+        installment_no: 5,
+        due_date: '2026-06-15',
+        amount: 197083,
+        status: 'Paid',
+        paid_date: '2026-06-14'
+      }
+    ]
+  }
+]
+
+QUERY 7: Loans above Rs. 1,500,000
+Interpretation: high-value loans, largest first.
+[
+  {
+    loan_id: 'L026',
+    customer_id: 'C036',
+    amount: 2487841
+  },
+  {
+    loan_id: 'L022',
+    customer_id: 'C007',
+    amount: 2458769
+  },
+  {
+    loan_id: 'L011',
+    customer_id: 'C008',
+    amount: 2306895
+  },
+  {
+    loan_id: 'L012',
+    customer_id: 'C023',
+    amount: 2302465
+  },
+  {
+    loan_id: 'L005',
+    customer_id: 'C033',
+    amount: 2196027
+  },
+  {
+    loan_id: 'L013',
+    customer_id: 'C039',
+    amount: 2195274
+  },
+  {
+    loan_id: 'L025',
+    customer_id: 'C042',
+    amount: 2167701
+  },
+  {
+    loan_id: 'L065',
+    customer_id: 'C042',
+    amount: 2166263
+  },
+  {
+    loan_id: 'L021',
+    customer_id: 'C007',
+    amount: 2114026
+  },
+  {
+    loan_id: 'L071',
+    customer_id: 'C048',
+    amount: 2078364
+  },
+  {
+    loan_id: 'L070',
+    customer_id: 'C026',
+    amount: 2038844
+  },
+  {
+    loan_id: 'L075',
+    customer_id: 'C002',
+    amount: 2034465
+  },
+  {
+    loan_id: 'L046',
+    customer_id: 'C031',
+    amount: 2021795
+  },
+  {
+    loan_id: 'L015',
+    customer_id: 'C048',
+    amount: 1982666
+  },
+  {
+    loan_id: 'L061',
+    customer_id: 'C018',
+    amount: 1943972
+  },
+  {
+    loan_id: 'L032',
+    customer_id: 'C004',
+    amount: 1907203
+  },
+  {
+    loan_id: 'L044',
+    customer_id: 'C020',
+    amount: 1898975
+  },
+  {
+    loan_id: 'L014',
+    customer_id: 'C038',
+    amount: 1843890
+  },
+  {
+    loan_id: 'L073',
+    customer_id: 'C035',
+    amount: 1745414
+  },
+  {
+    loan_id: 'L043',
+    customer_id: 'C012',
+    amount: 1738485
+  },
+  {
+    loan_id: 'L023',
+    customer_id: 'C037',
+    amount: 1716617
+  },
+  {
+    loan_id: 'L006',
+    customer_id: 'C011',
+    amount: 1714424
+  },
+  {
+    loan_id: 'L038',
+    customer_id: 'C011',
+    amount: 1656005
+  },
+  {
+    loan_id: 'L069',
+    customer_id: 'C043',
+    amount: 1638061
+  },
+  {
+    loan_id: 'L050',
+    customer_id: 'C001',
+    amount: 1594454
+  },
+  {
+    loan_id: 'L020',
+    customer_id: 'C013',
+    amount: 1563019
+  },
+  {
+    loan_id: 'L055',
+    customer_id: 'C004',
+    amount: 1550932
+  },
+  {
+    loan_id: 'L017',
+    customer_id: 'C029',
+    amount: 1531309
+  }
+]
+
+QUERY 8: Loan count by status
+Interpretation: the three status counts must add up to 79 clean loans.
+[
+  {
+    _id: 'Defaulted',
+    total_loans: 32
+  },
+  {
+    _id: 'Closed',
+    total_loans: 28
+  },
+  {
+    _id: 'Active',
+    total_loans: 19
+  }
+]
+
+QUERY 9: Average loan amount by loan type
+Interpretation: compares the average size of each loan product.
+[
+  {
+    _id: 'Auto',
+    average_amount: 1286492.7647058824,
+    total_loans: 17
+  },
+  {
+    _id: 'Personal',
+    average_amount: 1233442.6666666667,
+    total_loans: 21
+  },
+  {
+    _id: 'Education',
+    average_amount: 1052912.125,
+    total_loans: 16
+  },
+  {
+    _id: 'Home',
+    average_amount: 1049204.6,
+    total_loans: 25
+  }
+]
+
+QUERY 10: Loans with customer information
+Interpretation: $lookup joins each loan to its customer through customer_id.
+[
+  {
+    loan_id: 'L001',
+    loan_type: 'Auto',
+    amount: 500875,
+    customer_name: 'Arjun Mehta',
+    customer_city: 'Delhi'
+  },
+  {
+    loan_id: 'L002',
+    loan_type: 'Home',
+    amount: 236592,
+    customer_name: 'Ananya Sharma',
+    customer_city: 'Chennai'
+  },
+  {
+    loan_id: 'L003',
+    loan_type: 'Home',
+    amount: 499411,
+    customer_name: 'Rahul Verma',
+    customer_city: 'Mumbai'
+  },
+  {
+    loan_id: 'L004',
+    loan_type: 'Personal',
+    amount: 358122,
+    customer_name: 'Rahul Verma',
+    customer_city: 'Kolkata'
+  },
+  {
+    loan_id: 'L005',
+    loan_type: 'Auto',
+    amount: 2196027,
+    customer_name: 'Karan Malhotra',
+    customer_city: 'Kolkata'
+  },
+  {
+    loan_id: 'L006',
+    loan_type: 'Home',
+    amount: 1714424,
+    customer_name: 'Priya Patel',
+    customer_city: 'Mumbai'
+  },
+  {
+    loan_id: 'L007',
+    loan_type: 'Home',
+    amount: 295170,
+    customer_name: 'Neha Verma',
+    customer_city: 'Mumbai'
+  },
+  {
+    loan_id: 'L008',
+    loan_type: 'Education',
+    amount: 786918,
+    customer_name: 'Isha Reddy',
+    customer_city: 'Pune'
+  },
+  {
+    loan_id: 'L009',
+    loan_type: 'Home',
+    amount: 1222997,
+    customer_name: 'Priya Patel',
+    customer_city: 'Mumbai'
+  },
+  {
+    loan_id: 'L010',
+    loan_type: 'Personal',
+    amount: 420224,
+    customer_name: 'Priya Patel',
+    customer_city: 'Mumbai'
+  }
+]
+
+QUERY 11: Repayment status analysis
+Interpretation: $unwind expands the embedded repayments so their counts and totals can be grouped.
+[
+  {
+    _id: 'Late',
+    total_repayments: 104,
+    total_amount: 34073386
+  },
+  {
+    _id: 'Paid',
+    total_repayments: 86,
+    total_amount: 31209177
+  },
+  {
+    _id: 'Pending',
+    total_repayments: 82,
+    total_amount: 25566831
+  }
+]
+
+QUERY 12: Number of loans per customer
+Interpretation: reverse $lookup counts loans per customer, including customers with zero loans.
+[
+  {
+    customer_id: 'C048',
+    name: 'Neha Verma',
+    total_loans: 5,
+    total_loan_amount: 6358380
+  },
+  {
+    customer_id: 'C033',
+    name: 'Karan Malhotra',
+    total_loans: 4,
+    total_loan_amount: 4481615
+  },
+  {
+    customer_id: 'C002',
+    name: 'Simran Reddy',
+    total_loans: 4,
+    total_loan_amount: 4391684
+  },
+  {
+    customer_id: 'C011',
+    name: 'Priya Patel',
+    total_loans: 4,
+    total_loan_amount: 5013650
+  },
+  {
+    customer_id: 'C008',
+    name: 'Ananya Verma',
+    total_loans: 3,
+    total_loan_amount: 4000306
+  },
+  {
+    customer_id: 'C001',
+    name: 'Arjun Sharma',
+    total_loans: 3,
+    total_loan_amount: 2798992
+  },
+  {
+    customer_id: 'C041',
+    name: 'Neha Malhotra',
+    total_loans: 3,
+    total_loan_amount: 1080128
+  },
+  {
+    customer_id: 'C018',
+    name: 'Isha Reddy',
+    total_loans: 3,
+    total_loan_amount: 3840797
+  },
+  {
+    customer_id: 'C013',
+    name: 'Rohan Singh',
+    total_loans: 3,
+    total_loan_amount: 1895061
+  },
+  {
+    customer_id: 'C004',
+    name: 'Kavya Reddy',
+    total_loans: 2,
+    total_loan_amount: 3458135
+  }
+]
+
+==================================
+ALL 12 QUERIES EXECUTED SUCCESSFULLY
+==================================

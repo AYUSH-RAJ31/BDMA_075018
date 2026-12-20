@@ -1,0 +1,410 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Arjun Sharma",
+    "city": "Bengaluru",
+    "monthly_income": 120211,
+    "credit_score": 820,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Simran Reddy",
+    "city": "Kolkata",
+    "monthly_income": 108109,
+    "credit_score": 806,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Kavya Gupta",
+    "city": "Delhi",
+    "monthly_income": 174924,
+    "credit_score": 587,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Kavya Reddy",
+    "city": "Bengaluru",
+    "monthly_income": 161132,
+    "credit_score": 710,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Amit Patel",
+    "city": "delhi",
+    "monthly_income": 32999,
+    "credit_score": 716,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Vikram Verma",
+    "city": "Chennai",
+    "monthly_income": 48984,
+    "credit_score": 457,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Neha Sharma",
+    "city": "Chennai",
+    "monthly_income": 123447,
+    "credit_score": 362,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Ananya Verma",
+    "city": "Mumbai",
+    "monthly_income": 122282,
+    "credit_score": 442,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Ananya Kumar",
+    "city": "Bengaluru",
+    "monthly_income": 71128,
+    "credit_score": 831,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Rohan Reddy",
+    "city": "Chennai",
+    "monthly_income": 101202,
+    "credit_score": 305,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Priya Patel",
+    "city": "Mumbai",
+    "monthly_income": 158895,
+    "credit_score": 801,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Vikram Jain",
+    "city": "Pune",
+    "monthly_income": 37914,
+    "credit_score": 950,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C013",
+    "name": "Rohan Singh",
+    "city": "Kolkata",
+    "monthly_income": 30056,
+    "credit_score": 850,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C014",
+    "name": "Neha Gupta",
+    "city": "Jaipur",
+    "monthly_income": 91002,
+    "credit_score": 656,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C015",
+    "name": "Arjun Mehta",
+    "city": "Delhi",
+    "monthly_income": 185834,
+    "credit_score": 437,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C016",
+    "name": "Rahul Singh",
+    "city": "Mumbai",
+    "monthly_income": 183289,
+    "credit_score": 633,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C017",
+    "name": "Amit Mehta",
+    "city": "Hyderabad",
+    "monthly_income": 165795,
+    "credit_score": 412,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C018",
+    "name": "Isha Reddy",
+    "city": "Pune",
+    "monthly_income": null,
+    "credit_score": 849,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C019",
+    "name": "Kavya Patel",
+    "city": "Pune",
+    "monthly_income": 73127,
+    "credit_score": 637,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C020",
+    "name": "Pooja Jain",
+    "city": "Jaipur",
+    "monthly_income": 82678,
+    "credit_score": 503,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C021",
+    "name": "Pooja Sharma",
+    "city": "Chennai",
+    "monthly_income": 94669,
+    "credit_score": 324,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C022",
+    "name": "Rahul Patel",
+    "city": "Delhi",
+    "monthly_income": 116264,
+    "credit_score": 503,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C023",
+    "name": "Kavya Sharma",
+    "city": "Kolkata",
+    "monthly_income": 190329,
+    "credit_score": 828,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C024",
+    "name": "Rohan Kumar",
+    "city": "Bengaluru",
+    "monthly_income": 51362,
+    "credit_score": 522,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C025",
+    "name": "Simran Kumar",
+    "city": "Bengaluru",
+    "monthly_income": 134823,
+    "credit_score": 424,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C026",
+    "name": "Ananya Sharma",
+    "city": "Chennai",
+    "monthly_income": 84536,
+    "credit_score": 778,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C027",
+    "name": "Amit Gupta",
+    "city": "Bengaluru",
+    "monthly_income": null,
+    "credit_score": 578,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C028",
+    "name": "Ananya Sharma",
+    "city": "Jaipur",
+    "monthly_income": 138019,
+    "credit_score": 684,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C029",
+    "name": "Isha Malhotra",
+    "city": "Hyderabad",
+    "monthly_income": 57602,
+    "credit_score": 318,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C030",
+    "name": "Isha Mehta",
+    "city": "Kolkata",
+    "monthly_income": 123230,
+    "credit_score": 767,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C031",
+    "name": "Kavya Singh",
+    "city": "Kolkata",
+    "monthly_income": 193664,
+    "credit_score": 478,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C032",
+    "name": "Pooja Reddy",
+    "city": "Delhi",
+    "monthly_income": 161265,
+    "credit_score": 421,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C033",
+    "name": "Karan Malhotra",
+    "city": "Kolkata",
+    "monthly_income": 41650,
+    "credit_score": 611,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C034",
+    "name": "Kavya Patel",
+    "city": "Mumbai",
+    "monthly_income": 113362,
+    "credit_score": 520,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C035",
+    "name": "Isha Mehta",
+    "city": "Jaipur",
+    "monthly_income": 64691,
+    "credit_score": 828,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C036",
+    "name": "Simran Jain",
+    "city": "Bengaluru",
+    "monthly_income": 88515,
+    "credit_score": 525,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C037",
+    "name": "Pooja Kumar",
+    "city": "Hyderabad",
+    "monthly_income": 117147,
+    "credit_score": 780,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C038",
+    "name": "Priya Sharma",
+    "city": "Delhi",
+    "monthly_income": 143920,
+    "credit_score": 651,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C039",
+    "name": "Nikhil Gupta",
+    "city": "Hyderabad",
+    "monthly_income": 115147,
+    "credit_score": 324,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C040",
+    "name": "Simran Kumar",
+    "city": "Kolkata",
+    "monthly_income": 157264,
+    "credit_score": 625,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C041",
+    "name": "Neha Malhotra",
+    "city": "Mumbai",
+    "monthly_income": 142319,
+    "credit_score": 421,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C042",
+    "name": "Kavya Jain",
+    "city": "Hyderabad",
+    "monthly_income": 153904,
+    "credit_score": 780,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C043",
+    "name": "Rohan Jain",
+    "city": "Bengaluru",
+    "monthly_income": 102475,
+    "credit_score": 783,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C044",
+    "name": "Aarav Gupta",
+    "city": "Delhi",
+    "monthly_income": 28420,
+    "credit_score": 433,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C045",
+    "name": "Rahul Verma",
+    "city": "Mumbai",
+    "monthly_income": 178494,
+    "credit_score": 787,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C046",
+    "name": "Aarav Sharma",
+    "city": "Hyderabad",
+    "monthly_income": 26454,
+    "credit_score": 677,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C047",
+    "name": "Rahul Verma",
+    "city": "Kolkata",
+    "monthly_income": 88970,
+    "credit_score": 785,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C048",
+    "name": "Neha Verma",
+    "city": "Mumbai",
+    "monthly_income": 82646,
+    "credit_score": 508,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C049",
+    "name": "Amit Jain",
+    "city": "Bengaluru",
+    "monthly_income": 196722,
+    "credit_score": 780,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C050",
+    "name": "Karan Singh",
+    "city": "Kolkata",
+    "monthly_income": 109592,
+    "credit_score": 533,
+    "created_at": "2026-01-01"
+  },
+  {
+    "customer_id": "C001",
+    "name": "Arjun Sharma",
+    "city": "Bengaluru",
+    "monthly_income": 120211,
+    "credit_score": 820,
+    "created_at": "2026-01-01"
+  }
+]

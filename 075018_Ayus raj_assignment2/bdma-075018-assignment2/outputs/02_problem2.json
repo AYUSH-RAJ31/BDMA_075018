@@ -1,0 +1,122 @@
+{
+  "population": [
+    {
+      "orders_with_payment": 11972,
+      "cancelled_orders": 684,
+      "unavailable_orders": 383,
+      "cancellation_rate_pct": 5.71,
+      "total_payment_value": 19341492.32,
+      "cancelled_value": 1096785.43
+    }
+  ],
+  "by_payment_type": [
+    {
+      "orders": 6649,
+      "cancelled": 423,
+      "payment_type": "credit_card",
+      "cancellation_rate_pct": 6.36,
+      "total_value": 10707561.66,
+      "cancelled_value": 685280.92,
+      "cancelled_value_share_pct": 6.4
+    },
+    {
+      "orders": 2635,
+      "cancelled": 161,
+      "payment_type": "boleto",
+      "cancellation_rate_pct": 6.11,
+      "total_value": 4165040.77,
+      "cancelled_value": 254717.48,
+      "cancelled_value_share_pct": 6.12
+    },
+    {
+      "orders": 927,
+      "cancelled": 36,
+      "payment_type": "voucher",
+      "cancellation_rate_pct": 3.88,
+      "total_value": 1592538.29,
+      "cancelled_value": 61526.79,
+      "cancelled_value_share_pct": 3.86
+    },
+    {
+      "orders": 1761,
+      "cancelled": 64,
+      "payment_type": "debit_card",
+      "cancellation_rate_pct": 3.63,
+      "total_value": 2876351.6,
+      "cancelled_value": 95260.24,
+      "cancelled_value_share_pct": 3.31
+    }
+  ],
+  "by_installment_band": [
+    {
+      "orders": 8934,
+      "cancelled": 422,
+      "band_low": 1,
+      "band": "1 installment",
+      "cancellation_rate_pct": 4.72,
+      "total_value": 14520810.85,
+      "cancelled_value": 709434.06,
+      "cancelled_value_share_pct": 4.89
+    },
+    {
+      "orders": 1720,
+      "cancelled": 119,
+      "band_low": 2,
+      "band": "2-3 installments",
+      "cancellation_rate_pct": 6.92,
+      "total_value": 2708235.09,
+      "cancelled_value": 172660.31,
+      "cancelled_value_share_pct": 6.38
+    },
+    {
+      "orders": 964,
+      "cancelled": 98,
+      "band_low": 4,
+      "band": "4-6 installments",
+      "cancellation_rate_pct": 10.17,
+      "total_value": 1491746.59,
+      "cancelled_value": 138749.96,
+      "cancelled_value_share_pct": 9.3
+    },
+    {
+      "orders": 354,
+      "cancelled": 45,
+      "band_low": 7,
+      "band": "7-10 installments",
+      "cancellation_rate_pct": 12.71,
+      "total_value": 620699.79,
+      "cancelled_value": 75941.1,
+      "cancelled_value_share_pct": 12.23
+    }
+  ],
+  "credit_card_by_band": [
+    {
+      "orders": 3611,
+      "cancelled": 161,
+      "band_low": 1,
+      "band": "1 installment",
+      "cancellation_rate_pct": 4.46
+    },
+    {
+      "orders": 1720,
+      "cancelled": 119,
+      "band_low": 2,
+      "band": "2-3 installments",
+      "cancellation_rate_pct": 6.92
+    },
+    {
+      "orders": 964,
+      "cancelled": 98,
+      "band_low": 4,
+      "band": "4-6 installments",
+      "cancellation_rate_pct": 10.17
+    },
+    {
+      "orders": 354,
+      "cancelled": 45,
+      "band_low": 7,
+      "band": "7-10 installments",
+      "cancellation_rate_pct": 12.71
+    }
+  ]
+}
